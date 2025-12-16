@@ -1,0 +1,132 @@
+<style>
+    /* Estilos para la tabla gramatical */
+    .grammar-table {
+        width: 100%;
+        border-collapse: separate; 
+        border-spacing: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid #e0e0e0;
+    }
+    
+    .grammar-table th {
+        background-color: #2980b9; /* Azul profesional */
+        color: white;
+        padding: 18px;
+        text-align: left;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        width: 33%; /* Columnas equilibradas */
+    }
+
+    .grammar-table td {
+        padding: 25px 20px;
+        border-bottom: 1px solid #eee;
+        vertical-align: top;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    /* Efecto Hover solicitado */
+    .grammar-table tr:hover td {
+        background-color: #f0f8ff; /* Azul muy clarito al pasar el ratón */
+        transition: background-color 0.3s ease;
+    }
+
+    /* Estilos de texto */
+    .category-title {
+        font-size: 1.1em;
+        font-weight: bold;
+        color: #2c3e50;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .formula {
+        font-weight: bold;
+        color: #000;
+        display: block;
+        margin-bottom: 12px;
+        background-color: rgba(0,0,0,0.03);
+        padding: 5px 8px;
+        border-radius: 4px;
+        display: inline-block;
+    }
+
+    .example-text {
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    .translation {
+        color: #95a5a6; /* Gris para el español */
+        font-style: italic; /* Cursiva opcional, quítalo si no te gusta */
+        display: block;
+        font-size: 0.95em;
+    }
+</style>
+
+<table class="grammar-table">
+    <thead>
+        <tr>
+            <th>Type / Structure</th>
+            <th>TOO</th>
+            <th>ENOUGH</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <span class="category-title">With an adjective</span>
+                <span class="translation">Con un adjetivo</span>
+            </td>
+            <td>
+                <span class="formula">Too + adjective (+ full infinitive)</span>
+                <span class="example-text">Example: It’s too hot (to cook a stew).</span>
+                <span class="translation">Hace demasiado calor (para cocinar un potaje).</span>
+            </td>
+            <td>
+                <span class="formula">Adjective + enough (+ full infinitive)</span>
+                <span class="example-text">Example: You are not tall enough (to play basketball).</span>
+                <span class="translation">No eres suficientemente alto (para jugar al baloncesto).</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <span class="category-title">With a noun</span>
+                <span class="translation">Con un sustantivo</span>
+            </td>
+            <td>
+                <span class="formula">Too + many / much + noun (+ full infinitive)</span>
+                <span class="example-text">Example: Christian works too many hours (to have any hobby).</span>
+                <span class="translation">Cristian trabaja demasiadas horas (para tener algún hobby).</span>
+            </td>
+            <td>
+                <span class="formula">Enough + noun (+ full infinitive)</span>
+                <span class="example-text">Example: She has enough money (to buy a house).</span>
+                <span class="translation">Ella tiene suficiente dinero (para comprarse una casa).</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <span class="category-title">With an adverb</span>
+                <span class="translation">Con un adverbio</span>
+            </td>
+            <td>
+                <span class="formula">Too + adverb (+ full infinitive)</span>
+                <span class="example-text">Example: He arrived too late to see the opening of the performance.</span>
+                <span class="translation">Él llegó demasiado tarde (para ver la abertura de la actuación).</span>
+            </td>
+            <td>
+                <span class="formula">Adverb + enough (+ full infinitive)</span>
+                <span class="example-text">Example: He was driving quickly enough (to get noticed by the police).</span>
+                <span class="translation">Él conducía suficientemente rápido como para llamar la atención a la policía.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
